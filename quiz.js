@@ -1,9 +1,3 @@
-const modules = {
-  coastal: [...],
-  rivers: [...],
-  urban: [...],
-};
-
 const questions = [
   {
     text: "1. Explain how the sea defences in Hornsea help protect the coastline from erosion.",
